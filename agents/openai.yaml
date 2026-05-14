@@ -1,0 +1,4 @@
+interface:
+  display_name: "Long Cycle Collaboration"
+  short_description: "Maintain continuity for long-running AI projects."
+  default_prompt: "Use this skill to set up or operate a long-cycle project workflow with README, PLAN, PROGRESS, HANDOFF, RULES, PITFALLS, and HUMAN_ACTIONS documents."
